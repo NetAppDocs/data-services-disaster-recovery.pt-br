@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: release-notes/dr-whats-new.html 
 keywords: disaster recovery, bluexp, disaster recovery, vmware, vcenter, draas, disaster 
-summary: O NetApp Disaster Recovery é um serviço de recuperação de desastres baseado em nuvem que automatiza os fluxos de trabalho de recuperação de desastres. Com o NetApp Disaster Recovery, você pode replicar suas cargas de trabalho locais do VMware e do Kubernetes executadas em storage ONTAP para um site de recuperação de desastres. 
+summary: O NetApp Disaster Recovery é um serviço de recuperação de desastres baseado em nuvem que automatiza os fluxos de trabalho de recuperação de desastres. Com o NetApp Disaster Recovery, você pode replicar seus aplicativos VMware e Kubernetes locais, executados no armazenamento ONTAP, para um site de recuperação de desastres. 
 ---
 = Novidades no NetApp Disaster Recovery
 :hardbreaks:
@@ -13,6 +13,22 @@ summary: O NetApp Disaster Recovery é um serviço de recuperação de desastres
 
 [role="lead"]
 Descubra as novidades em NetApp Disaster Recovery.
+
+
+
+[[01-december-2026]]
+== 01 de dezembro de 2026
+
+
+
+[[netapp-console-local-support]]
+=== Suporte local do NetApp Console
+
+O NetApp Disaster Recovery agora é compatível com o NetApp Console local. O NetApp Console local é executado na sua própria infraestrutura, para que sua equipe controle a implantação, a conectividade e as operações diárias.
+
+Com o NetApp Console local, você pode executar a recuperação de desastres local para local sem precisar implantar um agente do Console.
+
+Para começar a usar o NetApp Console local, consulte link:https://docs.netapp.com/us-en/console-local/task-install-agent-on-prem-ova.html["instalar o NetApp Console local"^]. Para ver os requisitos específicos do Disaster Recovery, consulte link:https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-intro.html["Saiba mais sobre recuperação de desastres"^].
 
 
 
@@ -881,7 +897,7 @@ Para obter mais informações sobre a configuração geral de proxy no NetApp Co
 
 Você pode interromper o teste gratuito a qualquer momento ou esperar até que ele expire.
 
-Ver https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#end-the-free-trial["Encerrar o teste gratuito"] .
+Consulte  https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#30-day-free-trial["Encerrar o teste gratuito"].
 
 
 

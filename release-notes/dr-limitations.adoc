@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: release-notes/dr-limitations.html 
-keywords: disaster recovery, bluexp 
+keywords: disaster recovery, bluexp, netapp console local, discovery, issues 
 summary: Limitações conhecidas identificam plataformas, dispositivos ou funções que não são suportados por esta versão do serviço ou que não interoperam corretamente com ele. 
 ---
 = Limitações conhecidas no NetApp Disaster Recovery
@@ -32,7 +32,7 @@ Após a conclusão de um failover, não inicie a descoberta no vCenter de origem
 
 Se você precisar remover o cluster ONTAP FSx do NetApp Disaster Recovery, conclua as seguintes etapas:
 
-. No agente do NetApp Console , use as opções de conectividade do seu provedor de nuvem, conecte-se à VM Linux na qual o agente do Console é executado, reinicie o serviço "occm" usando o `docker restart occm` comando.
+. Para implantações do NetApp Console, no agente do NetApp Console, use as opções de conectividade do seu provedor de nuvem, conecte-se à VM Linux na qual o agente do Console é executado e reinicie o serviço "occm" usando o comando `docker restart occm`.
 
 
 Consulte https://docs.netapp.com/us-en/console-setup-admin/task-managing-connectors.html#connect-to-the-linux-vm["Gerenciar agentes de console existentes"^] .
@@ -54,4 +54,14 @@ Isso redescobre o armazenamento de dados, suas máquinas virtuais e seu relacion
 
 * Após executar um teste de failover, você precisa esperar pelo menos 52 horas para excluir o volume clonado.  Você precisa excluir o volume manualmente.  Após 52 horas, você poderá testar o failover novamente.
 * Se alguma parte da operação de montagem falhar, o failover não será bem-sucedido e as tarefas expirarão.  O Google pode levar até três dias para analisar o problema, período durante o qual todas as operações relacionadas ao armazenamento de dados no vCenter ficam bloqueadas.
+
+
+
+
+[[limitations-with-netapp-console-local]]
+== Limitações com o NetApp Console local
+
+* As notificações por e-mail não têm suporte em implantações locais do NetApp Console.
+* Apenas a recuperação de desastres de on-premises para on-premises é compatível.
+* Você deve usar uma licença BYOL (bring-your-own-license) para o NetApp Console local.
 

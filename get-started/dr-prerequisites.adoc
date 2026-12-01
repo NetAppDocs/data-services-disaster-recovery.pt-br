@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: get-started/dr-prerequisites.html 
-keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect 
+keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect, netapp console local 
 summary: Antes de usar a NetApp Disaster Recovery, certifique-se de que seu ambiente atenda aos requisitos de storage do ONTAP, do cluster do VMware vCenter ou do cluster Kubernetes e do NetApp Console. 
 ---
 = Pré-requisitos do NetApp Disaster Recovery
@@ -13,6 +13,8 @@ summary: Antes de usar a NetApp Disaster Recovery, certifique-se de que seu ambi
 
 [role="lead"]
 Valide os pré-requisitos de storage, do vCenter ou do cluster Kubernetes e do Console antes da configuração para que as cargas de trabalho estejam prontas para replicação e recuperação.
+
+Observe que, para o NetApp Console local, somente a recuperação de ambiente local para ambiente local é compatível.
 
 
 
@@ -155,6 +157,9 @@ TIP: Para usar a Recuperação de Desastres com Amazon Elastic VMware Service (E
 
 [[create-the-netapp-console-agent]]
 === Crie o agente do NetApp Console
+
+
+IMPORTANT: Para o NetApp Console local, nenhum agente do Console é necessário.
 
 O agente do Console é um componente de software que permite que o Console se comunique com seu storage do ONTAP e com clusters VMware vCenter ou clusters Kubernetes. Ele é necessário para que o Disaster Recovery funcione corretamente. O agente reside em sua rede privada (seja em um data center local ou em uma VPC na nuvem) e se comunica com suas instâncias de storage do ONTAP e com quaisquer componentes adicionais de servidor e aplicativo. Para o Disaster Recovery, isso significa acesso aos seus clusters vCenter gerenciados ou clusters Kubernetes.
 

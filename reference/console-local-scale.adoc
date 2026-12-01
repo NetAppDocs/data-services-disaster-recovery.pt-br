@@ -1,0 +1,33 @@
+---
+sidebar: sidebar 
+permalink: reference/console-local-scale 
+keywords: disaster recovery, console local, netapp console local, on-premises, scale 
+summary: Saiba mais sobre os requisitos para usar vários agentes de console com o NetApp Disaster Recovery. 
+---
+= Saiba mais sobre o desempenho de recuperação no NetApp Disaster Recovery para o NetApp Console local
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+
+
+[[vmware-performance]]
+== Desempenho do VMware
+
+| Escala | Capacidade de execução de tarefas por locatário | VMs por plano | - | - | - | | Pequeno | 20 | 100 | Médio | 30 | 125 | Grande | 50 | 200
+
+
+
+[[kubernetes]]
+== Kubernetes
+
+| Escala | Capacidade de execução de tarefas por locatário | Aplicativos por plano | - | - | - | | Pequeno | 20 | 6 | Médio | 30 | 6 | Grande | 50 | 6
+
+
+
+[[other-notes]]
+== Outras notas
+
+Intervalo de backup: mínimo de 30 minutos. Intervalo de conformidade: mínimo de 30 minutos. Intervalo de descoberta: 30 minutos é aceitável. VMs por datastore: 20 a 30 Até 4 RGs no caso de VmWare, 6 RGs/aplicativos no caso de Kubernetes

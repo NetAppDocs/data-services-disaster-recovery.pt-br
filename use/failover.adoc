@@ -109,6 +109,9 @@ O processo de failover envolve as seguintes operações. As operações que se r
 
 
 
+NOTE: Para cargas de trabalho do VMware, o endereço MAC (Media Access Control) da VM de origem persiste em caso de failover e failback.
+
+
 TIP: Para cargas de trabalho VMware, após o início do failover, você poderá ver as VMs recuperadas no vCenter do site de recuperação de desastres (VMs, redes e datastores). Por padrão, as VMs são recuperadas para a pasta Workload.
 
 [role="tabbed-block"]

@@ -110,7 +110,8 @@ Ao definir a frequência de snapshot, você deve escolher uma frequência de pel
 
 . Selecione *Adicionar AppVault* para criar o AppVault onde os dados de proteção serão salvos. Você também pode fazer link:task-appvault.html["gerenciar AppVaults"] isso na página Settings.
 +
-.. Insira um *Nome* e selecione o *Agente do Console* ao qual o AppVault deve ser conectado.
+.. Insira um *Nome* para o AppVault.
+.. Para implantações do NetApp Console, selecione o *agente do Console* ao qual o AppVault deve se conectar.
 .. Selecione o provedor de nuvem para hospedar o AppVault.
 .. Com base no provedor selecionado, o Disaster Recovery preenche as assinaturas de cloud configuradas existentes.
 +

@@ -155,8 +155,6 @@
   <block id="0b9c6eef4e3d3a222eb04e910d252339" category="section-title">Licenciamento</block>
   <block id="924cc6eaf82618251de609e2689ed733" category="paragraph">Você pode usar os seguintes tipos de licença:</block>
   <block id="63f202b7fcd80e9277a9e585cd35c7ae" category="list-text">Inscreva-se para um teste gratuito de 30 dias.</block>
-  <block id="c6f69d5df53a010be34f1bdca81f2d34" category="list-text">Traga sua própria licença (BYOL), que é um arquivo de licença NetApp (NLF) que você obtém do seu representante de vendas NetApp . Você pode usar o número de série da licença para ativar o BYOL no NetApp Console.</block>
-  <block id="f32471ef823f660bfa852ce10e9e5843" category="paragraph">As licenças para todos os serviços de dados do NetApp são gerenciadas por meio de assinaturas no NetApp Console.  Depois de configurar seu BYOL, você poderá ver uma licença ativa para o serviço no Console.</block>
   <block id="5ea3b0a3d2edc96d5ac390dd8d481432" category="paragraph">Você pode comprar uma licença a qualquer momento e não será cobrado até o término do teste de 30 dias.</block>
   <block id="7599cfdf730a164b0625ccc661508efa" category="list-text">O serviço também permite que você faça failback de máquinas virtuais para o local de origem original.</block>
   <block id="a6d3ce8aba8914f5380d164c99d7dab0" category="list-text">Você pode testar o processo de failover de recuperação de desastres sem interromper as máquinas virtuais originais.  O teste recupera máquinas virtuais para uma rede isolada criando um FlexClone do volume.</block>
@@ -187,33 +185,20 @@
   <block id="325aecd30f422d3052f14c25250caf12" category="list-text">*Objetivo do ponto de recuperação (RPO)*: A quantidade máxima de perda de dados aceitável em caso de desastre.  O RPO é definido na frequência de replicação de dados ou no cronograma de replicação do plano de replicação.</block>
   <block id="be2e75d3289741b6da261571f9377091" category="summary">Com o NetApp Disaster Recovery, você pode usar diferentes planos de licenciamento, incluindo um teste gratuito, uma assinatura paga conforme o uso ou trazer sua própria licença.</block>
   <block id="6fb21aa5ad614d3da3c4d910339be1a1" category="inline-link-macro">Saiba mais sobre funções e permissões de usuário no NetApp Disaster Recovery</block>
-  <block id="7f2210756be2a83d832be1ebb9b06adf" category="list-text">Compre uma assinatura pré-paga (PAYGO) do Amazon Web Services (AWS) Marketplace ou do Microsoft Azure Marketplace.</block>
   <block id="4e33b7dde110d702aea770ac0e58ff70" category="inline-link-macro">Saiba mais sobre assinaturas</block>
-  <block id="e23539b066371b4dcfdd50b7d80417d8" category="paragraph">Após o término do teste gratuito ou a licença expirar, você ainda poderá fazer o seguinte no serviço:</block>
   <block id="9a0514da0283645471837a7dd9cdd00a" category="list-text">Visualize qualquer recurso, como uma carga de trabalho ou plano de replicação.</block>
   <block id="1868701c43ed8ccfa46dc8fe93f4252f" category="list-text">Exclua qualquer recurso, como uma carga de trabalho ou plano de replicação.</block>
   <block id="1594f78ebbb281f7b5359eb6d2b89912" category="list-text">Execute todas as operações agendadas que foram criadas durante o período de teste ou sob a licença.</block>
-  <block id="b22e0a0c145eff4bd34bc6c46894b2a1" category="section-title">Experimente usando um teste gratuito de 30 dias</block>
   <block id="88c474e49a0cbbc7ef17d052040cd008" category="admonition">Não há limites de capacidade impostos durante o julgamento.</block>
-  <block id="dd8751ceddb247aced4307ca6fddff51" category="paragraph">Para continuar após o teste, você precisará comprar uma licença BYOL ou uma assinatura PAYGO AWS.  Você pode obter uma licença a qualquer momento e não será cobrado até o término do período de teste.</block>
   <block id="f37d436fdc8600ce24709a8f4435ec79" category="paragraph">Durante o teste, você terá funcionalidade total.</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">Passos</block>
   <block id="eaa52b724e772dfe312f572ca020bc0e" category="list-text">Faça login no<block ref="d6205946f936217747639e85e1340e8f" category="inline-link-rx"></block> .</block>
   <block id="dda714f6331b59ada1b0fc52851dd3e1" category="list-text">Na navegação à esquerda do NetApp Console , selecione *Proteção* &gt; *Recuperação de desastres*.</block>
   <block id="04f45bf7defd11ead0b4c56cf8c3f371" category="paragraph">Se esta for a primeira vez que você faz login neste serviço, a página de destino será exibida.</block>
-  <block id="d2898ede4dd2058939d6e98d118ac9fa" category="list-text">Se você ainda não adicionou um agente do Console para outros serviços, adicione um.</block>
   <block id="91e534d044a3d9c6a1c8575f89e73c9b" category="inline-link">Saiba mais sobre os agentes do Console</block>
-  <block id="919574c2e1cf45885dfdded4236ff487" category="section-title">Após o término do teste, assine através de um dos Marketplaces</block>
-  <block id="bcf9676a0e10268566bde64408935a14" category="paragraph">Após o término do teste gratuito, você pode comprar uma licença da NetApp ou assinar pelo AWS Marketplace ou Microsoft Azure Marketplace. Este procedimento fornece uma visão geral de alto nível de como assinar diretamente em um dos Marketplaces.</block>
   <block id="d54ccf88bc5eb0a90680898e52b66685" category="list-text">Selecione *Assinar no AWS Marketplace* ou *Assinar no Azure Marketplace*.</block>
   <block id="69351db009ad4b6cb7d230b4c8b9fe27" category="inline-link-macro">Saiba mais sobre o gerenciamento de assinaturas com o NetApp Console</block>
-  <block id="ee6d03e51dd7b0fc10c6b3c8fcab3718" category="section-title">Após o término do teste, adquira uma licença BYOL através da NetApp</block>
-  <block id="b9ef842238fa8d82db6b7559f33adc6c" category="paragraph">Após o término do teste, você poderá comprar uma licença por meio do seu representante de vendas da NetApp .</block>
-  <block id="6c91d60fe9654fb65360592ac8d4e690" category="paragraph">Se você trouxer sua própria licença (BYOL), a configuração inclui a compra da licença, a obtenção do arquivo de licença NetApp (NLF) e a adição da licença ao NetApp Console.</block>
-  <block id="6a2741e1bf15e5399236487df9335e92" category="inline-link">Saiba mais sobre como adicionar licenças com o NetApp Console</block>
-  <block id="756a96ce8c3b6dda4a9b7e72f55d1e13" category="section-title">Atualize sua licença quando ela expirar</block>
   <block id="a274f4d4670213a9045ce258c6c56b80" category="inline-link">Notificações</block>
-  <block id="d328601196a0fd3429ae19dd5f6b8276" category="inline-link">Saiba mais sobre como atualizar licenças com o NetApp Console</block>
   <block id="2c6b9011807f7d1e8a37a31be26bb7c0" category="list-text">Nos detalhes do menu suspenso, selecione *Encerrar teste gratuito*.</block>
   <block id="fc145d0284ba4e60c3b5f315355ac505" category="inline-image-macro">Fim da página de teste gratuito</block>
   <block id="be94b7e6fbf892064754b145ecdeb994" category="paragraph"><block ref="be94b7e6fbf892064754b145ecdeb994" category="inline-image-macro-rx" type="image"></block></block>
@@ -304,7 +289,6 @@
   <block id="07b0eade4402d209b5dbe587a8ad3f6f" category="inline-link">Implantar e configurar o ambiente de virtualização na AWS</block>
   <block id="2eccc2b2612ae991619a18b34919d843" category="paragraph">Para configurar um ambiente VMware Cloud na AWS, siga as etapas em<block ref="0faddedbfeb6e9d451b742468dbfc158" category="inline-link-rx"></block> . Um conjunto de luzes piloto também pode ser usado para fins de recuperação de desastres.</block>
   <block id="cb38b39495aded16d3565297386a9c9e" category="section-title">Nuvem privada</block>
-  <block id="2d5173c44bed7d94e4a1a4c7f08085be" category="paragraph">Para situações de local para local, instale o agente do Console em um dos sites físicos.</block>
   <block id="83e6b7ed81269663eb0d7ec5dd6eaa2e" category="section-title">Prepare-se para proteção local para local</block>
   <block id="b2deae88b1a0357caaa51258ab1694e1" category="list-text">Armazenamento ONTAP</block>
   <block id="24ce04d9d885f21cf716792277112054" category="list-text">Certifique-se de ter credenciais ONTAP .</block>
@@ -612,7 +596,6 @@
   <block id="aeff777298ac795cfadbc14e574716f0" category="paragraph">Às vezes, o NetApp Console não descobre o Amazon FSx for NetApp ONTAP .  Isso pode ocorrer porque as credenciais do FSx não estavam corretas.</block>
   <block id="cd3c7f52a188a682eee14ab69b14b618" category="paragraph">*Solução alternativa*: adicione o cluster Amazon FSx for NetApp ONTAP no NetApp Console e atualize periodicamente o cluster para exibir quaisquer alterações.</block>
   <block id="4abf0577f3f5e02a03a3f7f622f92917" category="paragraph">Se você precisar remover o cluster ONTAP FSx do NetApp Disaster Recovery, conclua as seguintes etapas:</block>
-  <block id="30c421e393d5aa57d14a1f76bca8f48f" category="list-text">No agente do NetApp Console , use as opções de conectividade do seu provedor de nuvem, conecte-se à VM Linux na qual o agente do Console é executado, reinicie o serviço "occm" usando o<block ref="8a101e578f40cd60390b7bf862cd4130" prefix=" " category="inline-code"></block> comando.</block>
   <block id="9f4c815c2ac6282475b2ac5c847609a7" category="inline-link">Gerenciar agentes de console existentes</block>
   <block id="96aeb70e42c22a98a839a95da74bd7cb" category="list-text">Na página NetApp Console Systems, adicione o sistema Amazon FSx for ONTAP novamente e forneça as credenciais do FSx.</block>
   <block id="827b8bb0e0d78845a402f73585acad5c" category="inline-link">Crie um sistema de arquivos Amazon FSx for NetApp ONTAP</block>
@@ -1193,7 +1176,6 @@
   <block id="e64b87421bcdfea630f17affd0f556c0" category="paragraph">Para mais detalhes, consulte<block ref="3e814dc0810571f12f20160040a8a04b" category="inline-link-rx"></block> .</block>
   <block id="21ec54e8fa286f966369a08c489ae5fa" category="paragraph">Para obter mais informações sobre o proxy inteligente para NetApp Disaster Recovery, consulte<block ref="820c3eb457916fa58a4c11f592fa4b9c" category="inline-link-rx"></block> .</block>
   <block id="6cdbb0f5e24518e290be78d5087326d9" category="paragraph">Para obter mais informações sobre a configuração geral de proxy no NetApp Console, consulte<block ref="ee748f633e32a464408350c15b5a4a4d" category="inline-link-rx"></block> .</block>
-  <block id="6fb6ea5db25971f01c5b56b2d1293a99" category="paragraph">Ver<block ref="5a3087a2b114066de4e4955d8182a972" category="inline-link-rx"></block> .</block>
   <block id="ebb3e9d9870ecf428a0b48a6447c51af" category="paragraph">Para mais detalhes, consulte<block ref="3699cc08be4a1997a50967db5ff8a709" category="inline-link-rx"></block> .</block>
   <block id="3964efa0939093eca0bac611eeb1782b" category="paragraph">Para obter detalhes sobre como incluir o mapeamento de sub-redes em seus sites, consulte<block ref="3699cc08be4a1997a50967db5ff8a709" category="inline-link-rx"></block> .</block>
   <block id="d95f27e12b72826e0000aff7eb4934ca" category="paragraph">Para mais detalhes, veja<block ref="5b36581a8c5714c490f4a04bda49832a" category="inline-link-macro-rx"></block> .</block>
@@ -1204,12 +1186,8 @@
   <block id="eccf4b156fba5109ca6b1ef2be2fd64e" category="paragraph">O NetApp Disaster Recovery agora oferece suporte ao Google Cloud VMware Engine, utilizando o Google Cloud NetApp Volumes para operações de migração, failover, failback e teste.  Essa integração possibilita fluxos de trabalho de recuperação de desastres contínuos entre ambientes locais e o Google Cloud.</block>
   <block id="7984e947265cc8b94c06702adbf28865" category="inline-link-macro">limitações</block>
   <block id="3c56503a9f48478890ac41e17395c762" category="list-text">Google Cloud VMware Engine (GCVE) com Google Cloud NetApp Volumes</block>
-  <block id="1a90436cad6b2c834a6f0bf4b63bb676" category="paragraph">Saiba mais sobre o<block ref="185be9890bef04443cd0fba90b4aff11" category="inline-link-rx"></block> .</block>
-  <block id="395a0c83d18cd49c5468e19cda311fa7" category="paragraph">Para adicionar um agente de console, consulte<block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block> .</block>
   <block id="eb90be323cff385f058b6740db7ea9b1" category="paragraph">Você pode visualizar os detalhes da assinatura na página de assinatura do NetApp Console . <block ref="cfbd6da620b5229d14162ae0313e9c37" category="inline-link-macro-rx"></block>.</block>
-  <block id="8a6e25252289a1daedac4f0edba496da" category="paragraph"><block ref="d5b487b8647d589ee708465fa8f6ee1a" category="inline-link-rx"></block>.</block>
   <block id="6b12a212016aaf0720b69178e6a86c8c" category="admonition">Esta mensagem também aparece no NetApp Console e em<block ref="2355a5350c49a10d2ea41458fca03a98" category="inline-link-rx"></block> .</block>
-  <block id="5ac6ac982b7e70ea7339a4a3b33bf830" category="paragraph"><block ref="e9f92cb99927db4b051f21efde07f04c" category="inline-link-rx"></block>.</block>
   <block id="58da51d642fdf90e20b6bc81ffd17071" category="cell">Google Cloud VMware Engine usando Google Cloud NetApp Volumes</block>
   <block id="c16627d554485432d2c775a2396d8ad6" category="section-title">Pré-requisitos e considerações do Google Cloud</block>
   <block id="8c9cabeb12945e6dfce2d25647e6e557" category="list-text">API de sincronização para transferir snapshots do armazenamento local para o Google Cloud NetApp Volumes.</block>
@@ -1697,7 +1675,6 @@
   <block id="7c8360c623f72c87d137fe47ca588b37" category="list-text">Na coluna alternativa, revise os grupos de recursos selecionados.</block>
   <block id="bad89bf47ba4744f9ff7e353a9ef6c29" category="list-text">Escolha os mapeamentos de namespace para cada namespace em cada grupo de recursos. Por padrão, o Disaster Recovery seleciona o destino para ser o mesmo que a origem. Você pode escolher um namespace diferente no cluster de destino.</block>
   <block id="c1b3f13568e3ebabe7652fbf9be2a874" category="list-text">Defina o mapeamento da classe de armazenamento para cada grupo de recursos. A classe de armazenamento deve estar vinculada a uma VM de armazenamento ONTAP emparelhada com o ambiente de origem. A classe de armazenamento padrão do cluster é usada se você não definir uma.</block>
-  <block id="f57e34b9733857c90f118e2860fdc560" category="list-text">Insira um *Nome* e selecione o *Agente do Console* ao qual o AppVault deve ser conectado.</block>
   <block id="aefecf255872cb18999d61ebae9d0cdc" category="list-text">Selecione o provedor de nuvem para hospedar o *AppVault*.</block>
   <block id="7174ea6988f438d85266f06a4d178a79" category="list-text">Selecione **Adicionar**.</block>
   <block id="38024e76a2b64efa68a6d51d33e31f6e" category="paragraph">*Configurações de rede* O Disaster Recovery oferece suporte a um amplo conjunto de opções de configuração para redes de máquinas virtuais. Pode ser necessário alterar essas opções se o site de destino tiver redes virtuais que utilizam configurações TCP/IP diferentes das redes virtuais de produção no site de origem.</block>
@@ -1726,7 +1703,6 @@
   <block id="d788b2476308b6754a77d77365caa671" category="list-text">Opcionalmente, inclua quaisquer *seletores de rótulo*.</block>
   <block id="f6389d8fe4b792c93b8e1fce64ca8b90" category="list-text">Opcionalmente, selecione *+ Recursos com escopo de cluster* para adicionar recursos que não estão vinculados a um namespace. Se escolher esta opção, selecione o *Grupo*, *Versão*, *Tipo* e, opcionalmente, adicione quaisquer seletores de rótulo. Selecione **Adicionar recurso**.</block>
   <block id="3bc4a4e3612ce92248802c21e699e973" category="doc">Adicionar locais em NetApp Disaster Recovery</block>
-  <block id="810cc49812caca1c98643608a0be801e" category="admonition">Certifique-se de que tanto a origem quanto o destino utilizem o mesmo agente do NetApp Console.</block>
   <block id="685264f986681135349a1c43fc1cee02" category="paragraph">Ao adicionar um site ao Disaster Recovery, você deve diferenciá-lo com base no tipo de recursos presentes no site. Você pode adicionar vCenters ou clusters Kubernetes.</block>
   <block id="61abb06b6e1ebd33dc80ab11d584e408" category="list-text">Em NetApp Disaster Recovery, selecione **Sites** na barra lateral.</block>
   <block id="17b326dede4f07a65e6eaeed2a4d3814" category="list-text">Atribua um **Nome** ao site. Para vCenters, você também deve selecionar uma localização para o site.</block>
@@ -1736,7 +1712,6 @@
   <block id="3feb9d576508e0f0d5b31b94130afff9" category="paragraph">Você precisa das seguintes informações para adicionar um vCenter cluster a um site:</block>
   <block id="6ec607d90131ba368742b9a99a146722" category="list-text">Escolha o site ao qual deseja adicionar um cluster Kubernetes. Selecione o menu de ações do site e, em seguida, **Adicionar cluster**.</block>
   <block id="7e592170164af97cef86b80a254c840b" category="list-text">Na página Sites, selecione o menu de ações de um site e clique em *Adicionar vCenter*.</block>
-  <block id="ff3b9c54386661390d0a394f4a1d50c4" category="list-text">Verifique se o *Site* está correto. Selecione o *Agente do Console* no menu suspenso.</block>
   <block id="6624948a0e54002a3f1d635263f05a0b" category="list-text">Adicione o endereço IP do vCenter, o número da porta, o nome de usuário do vCenter e a senha do vCenter.</block>
   <block id="b51a5e0538dbb0bc959f6bf2658efd1a" category="list-text">Para o Google Cloud VMware Engine, selecione *Projeto*, *Zona*, *Private cloud* e *Subnet* nos menus suspensos.</block>
   <block id="0cf8f150ece172498b51b76239a2389d" category="list-text">Para a AWS, forneça o *token da API* e o *ID organizacional longo* do VMC.</block>
@@ -1981,10 +1956,7 @@
   <block id="c10f52436d024067a59463c5ea0c9966" category="list-text">Outro ambiente VMware local baseado em NFS e/ou VMFS (iSCSI/FC) com armazenamento ONTAP</block>
   <block id="562e98f7c1898c8d6ea19c51f719228b" category="list-text">Outro ambiente VMware local baseado em NFS com armazenamento ONTAP ou um ambiente VMFS FC/iSCSI local</block>
   <block id="08ec25be97389edab02b4e5cbdc8edb5" category="section-title">Opções de licenciamento</block>
-  <block id="2e9455096be8b4965cdbde5e2161731b" category="paragraph">Você pode usar as seguintes opções de licenciamento:</block>
   <block id="45be3177175ff486efed8b44ba90e43d" category="paragraph">Ou, no menu Disaster Recovery, selecione *Ver métodos de pagamento*.</block>
-  <block id="913e2efda8033c4d362537a49d9ee67b" category="section-title">Adicione a licença ao NetApp Console</block>
-  <block id="18f9f0670619f2309b415af512fe847c" category="list-text">Se você ainda não adicionou um agente do NetApp Console, adicione um. Para obter detalhes, consulte <block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block>.</block>
   <block id="e6d3951614e88937cbc3d9b3798d1c60" category="paragraph">Ao usar o NetApp Disaster Recovery com o Google Cloud VMware Engine e o Google Cloud NetApp Volumes, certifique-se de configurar as permissões corretas e revisar as seguintes considerações.</block>
   <block id="1dc05b055f10ad30a0ff313460b26634" category="list-text">Entre em contato com a equipe de SRE do Google para adicionar os seguintes itens à lista de permissões:</block>
   <block id="1a72702bea711f39b088ed0d4020a87c" category="paragraph">Estes pré-requisitos se aplicam às instâncias do ONTAP e do Amazon FSx for NetApp ONTAP.</block>
@@ -2060,10 +2032,6 @@
   <block id="5a29a9fc808b533ac3b2f4df76c93e8b" category="paragraph">Para cargas de trabalho do Kubernetes, o NetApp Disaster Recovery protege volumes persistentes provisionados por meio do NetApp Trident no armazenamento ONTAP.</block>
   <block id="a153862bfd0588d7dc0f9a29fa98f22a" category="section-title">Licenciamento e custo</block>
   <block id="7695f18938c37b2aabf318dde48840c1" category="paragraph-title">Quais opções de licenciamento estão disponíveis para o NetApp Disaster Recovery?</block>
-  <block id="18a592d2cf2780535a0976d232a6b68d" category="paragraph">O NetApp Disaster Recovery oferece as seguintes opções de licenciamento:</block>
-  <block id="31199494c34737143146e2cf1a74b417" category="list-text">Um período de teste gratuito de 30 dias (sem limite de capacidade durante o período de teste)</block>
-  <block id="b99c57be085b04f4f2f1b3ce0008c1e1" category="list-text">Uma assinatura de pagamento conforme o uso (PAYGO) com Amazon Web Services (AWS) Marketplace, Azure Marketplace ou Google Cloud Marketplace</block>
-  <block id="a71c98e80ca40a1236ab4d4c8e91e837" category="list-text">Traga sua própria licença (BYOL), que é um NetApp License File (NLF) que você obtém com seu NetApp representante de vendas e ativa usando o número de série da licença no NetApp Console</block>
   <block id="0899260c78c1e54d84e3cf050a8f64e1" category="paragraph">As taxas de recuperação de desastres são baseadas na capacidade utilizada dos datastores no site de origem quando houver pelo menos uma VM ou recurso Kubernetes com um plano de replicação.</block>
   <block id="44023762377876d62f152da635813b23" category="paragraph-title">O que acontece se a capacidade for excedida?</block>
   <block id="b1cab6c26795bbf5933dd5e1fb5bc234" category="paragraph">Para um sistema BYOL (Bring Your Own License), se os dados excederem a capacidade permitida, as operações no serviço serão limitadas até que você obtenha uma licença de capacidade adicional ou atualize a licença no NetApp Console.</block>
@@ -2072,12 +2040,6 @@
   <block id="a7fd20275e66fa4773cec0d049fd6735" category="paragraph">Você pode adquirir uma licença ou assinar a qualquer momento e não será cobrado até o término do período de teste de 30 dias.</block>
   <block id="6c00e4926a955219a7e9c10de1457149" category="section-title">Ambientes e infraestrutura suportados</block>
   <block id="4514c3f298352ef857a50cd3d57cfd07" category="paragraph-title">Quais topologias de infraestrutura o Disaster Recovery suporta?</block>
-  <block id="f10dcf48d56e70a97e57a5179159d52e" category="paragraph">O NetApp Disaster Recovery suporta as seguintes topologias:</block>
-  <block id="f0fb78ff06794aa000c885a6cf7cc846" category="list-text">Recuperação de desastres (DR) em nuvem híbrida que replica um data center VMware local com ONTAP para uma infraestrutura de DR da AWS baseada em VMware Cloud on AWS ou Amazon Elastic VMware Service (Exchange Virtual Server) e Amazon FSx for NetApp ONTAP</block>
-  <block id="4f59f088502d409238ee98fb167b1627" category="list-text">Recuperação de desastres em nuvem privada que replica um ambiente VMware com o ONTAP vCenter para outro ambiente VMware com o ONTAP vCenter</block>
-  <block id="70cbd6c1eca3ee85af56ee77c142fbbc" category="list-text">Cloud DR que replica uma infraestrutura de DR da AWS baseada em VMware Cloud on AWS ou Exchange Virtual Server para outra infraestrutura de DR baseada na AWS usando FSx para NetApp ONTAP</block>
-  <block id="e5d74f9defabeca515d32bdc3e6882e0" category="list-text">Recuperação de desastres (DR) em nuvem híbrida que replica um data center VMware local com ONTAP para uma infraestrutura de DR do Google Cloud baseada no Google Cloud VMware Engine e no Google Cloud NetApp Volumes</block>
-  <block id="8b5545289388529be811a17842721533" category="list-text">Recuperação de desastres (DR) de Kubernetes para Kubernetes entre clusters usando o armazenamento ONTAP gerenciado pelo Trident</block>
   <block id="205c3abce10f4db11d5e7a43071941a3" category="section-title">Pré-requisitos e configuração</block>
   <block id="bee44633bd765795fd96a89d2ea8d744" category="list-title">Quais são os pré-requisitos que devem ser atendidos antes de usar o NetApp Disaster Recovery?</block>
   <block id="3cc5d65c196d5c02b066a3f38fabc422" category="list-text">Todos os clusters VMware que você deseja que o NetApp Disaster Recovery gerencie devem usar volumes ONTAP para hospedar quaisquer VMs que você queira proteger.</block>
@@ -2352,7 +2314,6 @@
   <block id="efcf3aea6733a7f1535a22c63a31816e" category="section-title">Sobre os relatórios de NetApp Disaster Recovery</block>
   <block id="0b3812b60ebe3c1059cea904557f00cb" category="paragraph">Antes de criar um plano de recuperação, adicione os sites que você deseja proteger no NetApp Disaster Recovery. Um site é um conjunto de servidores vCenter ou clusters Kubernetes, seja local ou na nuvem. Adicione tanto o site de produção quanto o site de recuperação de desastres para que o Disaster Recovery possa coordenar os recursos usados para a recuperação.</block>
   <block id="163f4744512c53baf24fa0cfd3a4e497" category="sidebar">Permissões necessárias do Trident</block>
-  <block id="1153c95a8d407c454fc356499e80ce24" category="paragraph">NetApp Disaster Recovery oferece várias opções de licenciamento, incluindo um teste gratuito, uma assinatura de pagamento conforme o uso e a opção de trazer sua própria licença (BYOL). Confirme seu modelo de licenciamento antes de configurar a recuperação de desastres para garantir que o serviço atenda às necessidades da sua organização.</block>
   <block id="2f10eb504784057b33920ac8cf9d39bc" category="paragraph">Para fazer login no NetApp Disaster Recovery, use suas credenciais do site de suporte da NetApp ou cadastre-se para um login em nuvem da NetApp com seu endereço de e-mail e senha.<block ref="83012c4a40bb3321733997744c83daa9" category="inline-link-rx"></block>.</block>
   <block id="f4040f71a7d553f2519487070892b115" category="section-title">Funções do usuário</block>
   <block id="6f3015e9c08dbe0a0c048cd314e0e8ea" category="paragraph">Em NetApp Disaster Recovery, tarefas específicas exigem funções de usuário específicas. Certifique-se de que você atribuiu as funções corretas aos usuários.</block>
@@ -2362,7 +2323,6 @@
   <block id="0f90d40f52124cc1ea0fddb212b47ef3" category="inline-image-macro">Captura de tela da landing page para NetApp Disaster Recovery</block>
   <block id="10bbb43332175a82cbd613c185c52932" category="paragraph"><block ref="10bbb43332175a82cbd613c185c52932" category="inline-image-macro-rx" type="image"></block></block>
   <block id="61493fb7ce16e72db3c2cf4bb6a2c308" category="paragraph">Caso contrário, o Painel de Recuperação de Desastres é exibido.</block>
-  <block id="6f8eac83cd95ea0227f0b0d3e138f4f4" category="list-text">Se você for um usuário do Console com um agente existente, ao selecionar *Recuperação de desastres*, uma mensagem sobre como se cadastrar aparecerá.</block>
   <block id="56dba1a0fa6fc2322a683fe201c0ee47" category="inline-image-macro">Painel de Recuperação de Desastres</block>
   <block id="e21367b623115dc2d573941e82450d18" category="paragraph"><block ref="e21367b623115dc2d573941e82450d18" category="inline-image-macro-rx" type="image"></block></block>
   <block id="d05f28ac4af4437fc2d15ad33f1d60d9" category="paragraph">Para utilizar o NetApp Disaster Recovery, primeiro prepare seu ambiente de recuperação antes de uma interrupção, para que a replicação e o failover possam ser configurados e testados com o mínimo de atraso.</block>
@@ -2381,8 +2341,6 @@
   <block id="70de8fd72044fea5813c432b196646c1" category="paragraph">Antes de configurar o NetApp Disaster Recovery para Kubernetes, prepare cada cluster Kubernetes para garantir sua prontidão para replicação e failover. A proteção normalmente se aplica a um cluster de origem e a um cluster de destino; conclua esses procedimentos em cada cluster do par.</block>
   <block id="b69b0deae43f067aceec60ca46b81e75" category="paragraph">Aprenda como configurar o NetApp Disaster Recovery, garantindo que seu sistema atenda aos requisitos para descobrir cargas de trabalho com sucesso e configurar planos de replicação para se preparar para o failover.</block>
   <block id="450c303d7338ae99abb9140e57f1802f" category="paragraph">A função de _Super admin_ ou _Organization admin_ é necessária para implantar um agente do Console e atribuir permissões.</block>
-  <block id="4cdcdd6cc684e8847f57a8c461306706" category="inline-link-macro">Implantar um agente de Console</block>
-  <block id="da0194b4447687b49b43d16da4a421bf" category="list-text"><block ref="da0194b4447687b49b43d16da4a421bf" category="inline-link-macro-rx"></block></block>
   <block id="4fbda210d9079288afd6f2ccf0b2fcf4" category="inline-link-macro">Analise as funções de usuário do NetApp Disaster Recovery e atribua permissões aos usuários que precisam delas</block>
   <block id="dd112af035097a220b3fd99a9f196044" category="list-text"><block ref="dd112af035097a220b3fd99a9f196044" category="inline-link-macro-rx"></block></block>
   <block id="a3f1443a0df3325eac10e29ebb8e240a" category="list-text"><block ref="a3f1443a0df3325eac10e29ebb8e240a" category="inline-link-macro-rx"></block></block>
@@ -2600,7 +2558,6 @@
   <block id="b3e7dfd83034617a91d5a1be7f74055b" category="paragraph">O Disaster Recovery usa a tecnologia do ONTAP SnapMirror com orquestração nativa integrada do VMware ou a orquestração do Trident Protect para proteger as VMs do VMware e suas imagens de SO associadas em disco, além de aplicações do Kubernetes, mantendo todos os benefícios de eficiência de storage do ONTAP. O Disaster Recovery usa essas tecnologias como transporte de replicação para o site de recuperação de desastres. Isso permite a melhor eficiência de storage do setor (compressão e deduplicação) nos sites primário e secundário.</block>
   <block id="3ebbf23ba50e07756ddcd2485d953475" category="inline-image-macro">Diagrama mostrando os componentes da recuperação de desastres</block>
   <block id="7195ac9dd6e3af45d745246debfba2ad" category="paragraph"><block ref="7195ac9dd6e3af45d745246debfba2ad" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="26c62672aafd61087f3a4d8013891f60" category="paragraph">A recuperação de desastres pode ser acessada por meio do NetApp Console.</block>
   <block id="c8c4f59956ff43c8a6964b11f5209977" category="section-title">Benefícios de usar o Disaster Recovery</block>
   <block id="6cdbd2d48a0f55f24982b20f455a98f9" category="paragraph">O Disaster Recovery oferece os seguintes benefícios:</block>
   <block id="f1db337da3c97e9428faa01903aba903" category="list-text">Experiência de usuário simplificada para descoberta do vCenter e de clusters Kubernetes, e para a recuperação de aplicações com múltiplas operações de recuperação em ponto no tempo.</block>
@@ -2636,7 +2593,6 @@
   <block id="affab1b6367bef4677f496e13e320a3b" category="list-text">*Agente do Console*: um componente de software leve que é executado na sua rede hospedada na nuvem ou no seu ambiente VMware local. Ele se comunica com o NetApp Console e gerencia a replicação de dados entre seu ambiente local e o site de recuperação de desastres. O agente do Console é instalado em uma máquina virtual no seu ambiente VMware. Para cargas de trabalho do Kubernetes, o agente do Console se comunica com seus clusters do Kubernetes da mesma maneira.</block>
   <block id="38da94d06a2516162e196e50c78a73d9" category="list-text">*clusters de armazenamento ONTAP*: os clusters de armazenamento ONTAP são os sistemas de storage primário que hospedam suas cargas de trabalho VMware e Kubernetes. Os clusters de armazenamento ONTAP fornecem a infraestrutura de storage subjacente para seus planos de recuperação de desastres. O Disaster Recovery usa APIs de storage do ONTAP para gerenciar clusters de armazenamento ONTAP, como arrays locais e soluções baseadas em nuvem, como Amazon FSx for NetApp ONTAP.</block>
   <block id="0c1213ffb07f9b928d8aedc30d8bf471" category="list-text">*Clusters do Kubernetes e o Trident Protect*: Para cargas de trabalho do Kubernetes, o Trident Protect é instalado e registrado em cada cluster do Kubernetes protegido pelo o Disaster Recovery. Ao adicionar um cluster do Kubernetes como um site, o Disaster Recovery orienta você na instalação e no registro do Trident Protect nesse cluster.</block>
-  <block id="2ddcc8847b5d667aca3c682fd84e8ab5" category="paragraph">*Tipos de datastore suportados* O Disaster Recovery suporta os seguintes tipos de datastore:</block>
   <block id="4a4990a1d1ce4f6aa98a5970e47892fe" category="section-title">Termos que podem ajudar você na recuperação de desastres</block>
   <block id="2b5f8dc54747bbcb48284f133ee43118" category="list-text">*Objetivo de tempo de recuperação (RTO)*: o tempo máximo aceitável para se recuperar de um desastre. O RTO é definido no plano de replicação e corresponde ao tempo necessário para fazer failover para o site de recuperação de desastres e reiniciar todas as máquinas virtuais ou aplicativos.</block>
   <block id="11e8ef6c745ec09d5f1b66d18a48f56f" category="list-text">*Grupo de recursos*: um contêiner lógico que permite gerenciar várias VMs, datastores ou recursos do Kubernetes como uma única unidade. Uma VM pode pertencer a apenas um grupo de recursos por vez. Você pode criar um grupo de recursos para cada aplicativo ou carga de trabalho que deseja proteger.</block>
@@ -2644,17 +2600,12 @@
   <block id="4bc0149c14bb098f71ef5223e8bf8967" category="list-text">*AppVault*: Para cargas de trabalho do Kubernetes, um destino de storage de nuvem em que o Trident Protect salva os dados de proteção do Kubernetes.</block>
   <block id="4868d3cc9d57f4fa3f38e116296c33f2" category="list-text">*O Trident Protect*: o software da NetApp que o Disaster Recovery usa para proteger aplicações Kubernetes.</block>
   <block id="ac32900816922433dd79b8dfab98773d" category="admonition">As cobranças do Disaster Recovery são baseadas na capacidade usada no site de origem quando há pelo menos uma VM ou recurso do Kubernetes que tenha um plano de replicação. A capacidade de um datastore em failover não está incluída no limite de capacidade. Para um BYOL, se os dados excederem a capacidade permitida, as operações no serviço ficam limitadas até que você obtenha uma licença de capacidade adicional ou atualize a licença no NetApp Console.</block>
-  <block id="040135b2aea8a04d62313bbc320b8d55" category="paragraph">Você pode experimentar o Disaster Recovery com um teste gratuito de 30 dias.</block>
-  <block id="629e624050996eb9893fab04112fc5d1" category="list-text">Após configurar o agente, na página inicial do NetApp Disaster Recovery, o botão para adicionar o agente muda para um botão para iniciar um teste gratuito. Selecione *Iniciar teste gratuito*.</block>
   <block id="bc1f048efb876e6a8ce5dbc5b2178c3b" category="list-text">No Disaster Recovery, você verá uma mensagem informando que a avaliação gratuita está expirando. Na mensagem, selecione *Assinar ou comprar uma licença*.</block>
   <block id="922c5ad30f74d1c9f134632a78df9c2c" category="inline-image-macro">A página "Disaster Recovery Payment methods"</block>
   <block id="3342637494bc433f5a7e7fba604b94c1" category="paragraph"><block ref="3342637494bc433f5a7e7fba604b94c1" category="inline-image-macro-rx" type="image"></block></block>
   <block id="04ed2baccb6dec97834349b029ac8a51" category="list-text">Use o AWS Marketplace ou o Microsoft Azure Marketplace para assinar o *Disaster Recovery*.</block>
   <block id="fd2a626401c2e15e26521be5a7e55b2b" category="list-text">Ao retornar ao Disaster Recovery, uma mensagem informa que você está inscrito.</block>
-  <block id="d379bb953a69c65ca9d7f48bc924992b" category="paragraph">Depois de adquirir sua licença do Disaster Recovery com um representante de vendas da NetApp, você pode gerenciá-la no Console.</block>
-  <block id="1b96a4608beae42037643e35398a5313" category="paragraph">Se o prazo da sua licença estiver próximo da data de vencimento ou se a sua capacidade licenciada estiver atingindo o limite, você receberá uma notificação na interface do usuário do Disaster Recovery. Você pode atualizar sua licença do Disaster Recovery antes que ela expire para que não haja interrupção na sua capacidade de usar o serviço.</block>
   <block id="28bf04e21fb850e954d526bd268d842f" category="list-text">No Disaster Recovery, selecione *Teste gratuito: ver detalhes*.</block>
-  <block id="29150f7c150eaf7247c3c292da046de4" category="admonition">Se você encerrar o período de avaliação gratuita, não solicitar a exclusão de dados e não adquirir uma licença ou assinatura, o Disaster Recovery excluirá todos os seus dados 60 dias após o término do período de avaliação gratuita.</block>
   <block id="99255c13806e43432065bf3dd8a9368b" category="inline-link-macro">funções e permissões de usuário no Disaster Recovery</block>
   <block id="edc1dc1c1df523fea9026624a6ab85a4" category="paragraph">Para obter mais informações, consulte: * <block ref="332808829814672723b8080b2ce18de0" category="inline-link-macro-rx"></block> * <block ref="ac8a9d8d6bca78a52bdf47d9949c1df4" category="inline-link-macro-rx"></block></block>
   <block id="bd7fdc978e681b03bf252c285e7a6561" category="summary">Antes de usar a NetApp Disaster Recovery, certifique-se de que seu ambiente atenda aos requisitos de storage do ONTAP, do cluster do VMware vCenter ou do cluster Kubernetes e do NetApp Console.</block>
@@ -2682,8 +2633,6 @@
   <block id="8974a045d9bb4f56a26bf557e25bd2e4" category="list-text">*O VMware Cloud for AWS*: oferece suporte à implantação em um ambiente de SDDC de cluster estendido de AZ único ou AZ duplo. O Disaster Recovery oferece suporte apenas a implantações de SDDC de AZ único para o VMware Cloud on AWS.</block>
   <block id="b955e97b8a24fe3b20feff8ac88fdc87" category="list-text">*AWS FSx for NetApp ONTAP*: quando o Amazon FSx for NetApp ONTAP é implantado em uma configuração multi-AZ, cada volume pertence a um sistema de arquivos FSx for ONTAP, e os dados são espelhados para o segundo sistema de arquivos. O FSx for ONTAP pode ser implantado em configurações single-AZ ou multi-AZ. O NetApp Disaster Recovery oferece suporte a ambos os modelos de implantação.</block>
   <block id="840ab54c40d4e930de26a0684043267a" category="paragraph">Para configurar a recuperação de desastres para proteção de ambientes locais para a nuvem usando a AWS, você precisa configurar o seguinte:</block>
-  <block id="be28b3eae0b0493a4f8536cf4d022446" category="paragraph">Você pode usar o Disaster Recovery para proteger VMs do VMware hospedadas em um ou mais clusters do vCenter, replicando os datastores das VMs para outro cluster do vCenter, seja no mesmo datacenter privado ou em um datacenter privado remoto ou colocalizado.</block>
-  <block id="676208f02b89495693f32fd633eece57" category="paragraph">Certifique-se de que os seguintes requisitos sejam atendidos antes de configurar o Disaster Recovery para proteção local para local:</block>
   <block id="d95de7a089ea24ce830b5161368fae68" category="list-text">Revisão <block ref="e2308177194cd3965bd843f87b9fd0f9" category="inline-link-macro-rx"></block> necessária para o Disaster Recovery.</block>
   <block id="26c6b1beb8bf126c62721ebfc78169c0" category="paragraph">Quando um proxy é configurado, o Disaster Recovery tenta se comunicar diretamente com o VMware ou o ONTAP e usa o proxy configurado caso a comunicação direta falhe.</block>
   <block id="7a3080d8083721a4428867c33f09266c" category="paragraph">A implementação do proxy de Recuperação de Desastres requer comunicação pela porta 443 entre o agente do Console e quaisquer servidores vCenter e arrays ONTAP usando o protocolo HTTPS. O agente de Recuperação de Desastres, dentro do agente do Console, se comunica diretamente com o VMware vSphere, o servidor vCenter ou o ONTAP ao executar ações.</block>
@@ -2724,7 +2673,6 @@
   <block id="2baa594a7cfc55ddae8c424f3a887f24" category="list-text">No NetApp Disaster Recovery, selecione **Sites**.</block>
   <block id="bbbae6ae1c0cf05e2f0e2996f3b08b4c" category="inline-image-macro">Ícone do menu Ações no Disaster Recovery</block>
   <block id="28994a8c48fe2bf36a4513a957172ece" category="list-text">Na Recuperação de Desastres, selecione *Sites*; na linha do vCenter, selecione a opção *Ações* <block ref="e565ed5629d6d3091da16ffc9809c326" category="inline-image-macro-rx" type="image"></block> e, no menu Ações, selecione *Atualizar* para atualizar a descoberta do FSx na Recuperação de Desastres.</block>
-  <block id="7613a19a07731d7fd5f534ad90af4ebd" category="summary">O NetApp Disaster Recovery é um serviço de recuperação de desastres baseado em nuvem que automatiza os fluxos de trabalho de recuperação de desastres. Com o NetApp Disaster Recovery, você pode replicar suas cargas de trabalho locais do VMware e do Kubernetes executadas em storage ONTAP para um site de recuperação de desastres.</block>
   <block id="20ef1f208976ddf53dfb65ed0d366bac" category="paragraph">Esta versão do Disaster Recovery inclui as seguintes atualizações:</block>
   <block id="94ab25f2fde76dff0273681548c33ef0" category="paragraph">As informações sobre os pré-requisitos para recuperação de desastres foram atualizadas.</block>
   <block id="64c35d5206499e8e82984bef8979d7fa" category="paragraph">Consulte<block ref="652f2d7cb27b588f621cf9ffbc89d796" category="inline-link-rx"></block>.</block>
@@ -2831,7 +2779,6 @@
   <block id="6c6def1e063357d2dbcb737904433f45" category="paragraph">Versão 4.3.9</block>
   <block id="6c0cf6e0bcdd11f211b4e682480a409b" category="summary">Monitore os trabalhos no NetApp Disaster Recovery para ver o histórico deles, auditar as operações do usuário e acompanhar operações potencialmente problemáticas ou que atingiram o tempo limite.</block>
   <block id="a0b10368604904a36461ecb27e11a658" category="section-title">Sobre o monitoramento de tarefas</block>
-  <block id="8dec9ccdd6e1ed3c94d0a2f1aa6d21a8" category="paragraph">Se você executar novamente uma tarefa de descoberta, ressincronização, conformidade, proteção, plano de replicação ou retenção de backup que falhou, foi cancelada ou expirou, o Disaster Recovery registra a nova execução como uma nova tarefa e registra o usuário que a iniciou, para que você possa ver quem realizou cada ação. As novas execuções de operações de failback, failover e migração são listadas na tarefa original, e o usuário que iniciou a nova execução não aparece na lista.</block>
   <block id="f93bdc0664253a11e5d06cbc704f8d85" category="paragraph">Você pode cancelar uma tarefa em andamento ou na fila se ela estiver travada ou se precisar priorizar uma operação pendente.</block>
   <block id="d89601481d21a5b4c57d9d0c59bcbce3" category="list-text">Selecione o menu de ações e, em seguida, selecione **Cancelar tarefa**.</block>
   <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
@@ -2841,4 +2788,103 @@
   <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
   <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">Este é um ID gerado pelo sistema que corresponde ao seu e-mail. Na página *Gerenciamento de NSS*, você pode visualizar seu e-mail no <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> menu.</block>
   <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">Se você precisar atualizar seus tokens de credencial de login, também há a opção *Atualizar Credenciais* no <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> menu.</block>
+  <block id="f13aed3964a0371746c2a054656f6420" category="paragraph">Consulte <block ref="d0395d1fb115a267901c073fea31d874" category="inline-link-rx"></block>.</block>
+  <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">Suporte local do NetApp Console</block>
+  <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">O NetApp Disaster Recovery agora é compatível com o NetApp Console local. O NetApp Console local é executado na sua própria infraestrutura, para que sua equipe controle a implantação, a conectividade e as operações diárias.</block>
+  <block id="a08e1772db6b0ffd119a11de453463ad" category="paragraph">Com o NetApp Console local, você pode executar a recuperação de desastres local para local sem precisar implantar um agente do Console.</block>
+  <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">instalar o NetApp Console local</block>
+  <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">Para começar a usar o NetApp Console local, consulte <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>. Para ver os requisitos específicos do Disaster Recovery, consulte <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>.</block>
+  <block id="c2d8f1f2e36bbcafe53cc8aee90f8536" category="paragraph">Para o NetApp Console, o Disaster Recovery é compatível com configurações locais e em nuvem. Para o NetApp Console local, o Disaster Recovery é compatível apenas com configurações locais para locais.</block>
+  <block id="ac0b26af8b3c6639ca6d84d07ac72f2a" category="paragraph">O Disaster Recovery oferece suporte a duas opções de licença:</block>
+  <block id="d252b2ab6cce141bf63dd91165dd568f" category="list-text">Uma assinatura de pagamento conforme o uso (PAYGO) de um marketplace de hiperescalador, disponível apenas para implantações do NetApp Console.</block>
+  <block id="0b72febea5b095cafae2a57ed2353c4b" category="list-text">Traga sua própria licença (BYOL), que é um NetApp License File (NLF) que você obtém com seu representante de vendas da NetApp e ativa usando o número de série da licença no NetApp Console. As licenças BYOL são necessárias para implantações locais do NetApp Console. Elas também estão disponíveis para implantações do NetApp Console.</block>
+  <block id="100afff161a9e62dad2e85bb16c934ac" category="paragraph">O Disaster Recovery também oferece um teste gratuito de 30 dias. Não há limites de capacidade durante o período de teste.</block>
+  <block id="dc835a08f58ee213076b93a0a17e8fe3" category="paragraph">A recuperação de desastres em implantações do NetApp Console oferece suporte às seguintes topologias:</block>
+  <block id="b962440bf4e8b872d9046b277e8b8f79" category="list-text">Recuperação de desastres em nuvem híbrida que replica um data center local do VMware e ONTAP para uma infraestrutura de DR da AWS baseada em VMware Cloud on AWS ou Amazon Elastic VMware Service (EVS) e Amazon FSx for NetApp ONTAP</block>
+  <block id="3b8bef1974cbff1494a69576761cf8c1" category="list-text">Recuperação de desastres em nuvem privada que replica um ambiente VMware local mais ONTAP vCenter para outro ambiente VMware local mais ONTAP vCenter</block>
+  <block id="9573d329d9097873f350c9c058d85a5a" category="list-text">Recuperação de desastres na nuvem que replica uma infraestrutura de DR da AWS baseada em VMware Cloud on AWS ou Exchange Virtual Server para outra infraestrutura de DR baseada em AWS usando o FSx for NetApp ONTAP</block>
+  <block id="e8412bb08982f4c000416944be233d55" category="list-text">Recuperação de desastres em nuvem híbrida que replica um datacenter local do VMware mais ONTAP para uma infraestrutura de recuperação de desastres do Google Cloud baseada no Google Cloud VMware Engine e no Google Cloud NetApp Volumes</block>
+  <block id="ba1e06615791b887f7fd702525348a7b" category="list-text">Recuperação de desastres de Kubernetes para Kubernetes entre clusters usando armazenamento ONTAP gerenciado pelo Trident</block>
+  <block id="534ab8f55dc074f8cd3ff5193c927b01" category="paragraph">Para o NetApp Console local, a recuperação de desastres suporta apenas a recuperação de desastres de um ambiente local para outro ambiente local.</block>
+  <block id="2083b404f0ed0d5cbe5eeeec79d545a4" category="admonition">Nenhum agente do Console é necessário para implantações locais do NetApp Console.</block>
+  <block id="40dbd93fa08359b0c339b8d665f8095c" category="paragraph">A recuperação de desastres pode ser acessada por meio do NetApp Console e do NetApp Console local.</block>
+  <block id="57a99b50e75305b46dcbea508b9a388b" category="inline-link-macro">NetApp Console local</block>
+  <block id="cef69d06c6e765fa50ef6019a6e972f8" category="paragraph">Saiba mais sobre o <block ref="464d85c510216260a3e5151d59092e5c" category="inline-link-rx"></block> e <block ref="bc0a70793acb69f0dc98d3057d1ff8b3" category="inline-link-macro-rx"></block>.</block>
+  <block id="c5f2d4115d3773cad1bba606edadae47" category="list-text">Traga sua própria licença (BYOL), que é um NetApp License File (NLF) que você obtém com seu representante de vendas da NetApp. Você pode usar o número de série da licença para ativar a BYOL no NetApp Console. Para o NetApp Console local, você precisa usar uma licença BYOL.</block>
+  <block id="17a9b7569335c45c1d2c2262bd629b4c" category="paragraph">As licenças para todos os serviços de dados da NetApp são gerenciadas por meio de assinaturas no NetApp Console ou no NetApp Console local. Depois de configurar seu BYOL, você poderá ver uma licença ativa para o serviço no Console.</block>
+  <block id="a2cb0851bf196f60e80d63be63a3ec9d" category="paragraph">*NetApp Console local*: o Disaster Recovery também está disponível com o NetApp Console local, que é executado na sua própria infraestrutura, para configurações de recuperação de desastres de ambiente local para ambiente local.</block>
+  <block id="314d3bffe9ee808d5e0a09ff99baabf1" category="admonition">Nenhum agente do Console é necessário para recuperação de desastres com o NetApp Console local.</block>
+  <block id="2c88cce0ca0f3aa15a0621daec1ca9e5" category="paragraph">*Tipos de datastore suportados*</block>
+  <block id="48d4039cbfeed202a576fb2dbb8ed888" category="paragraph">O Disaster Recovery é compatível com os seguintes tipos de datastore:</block>
+  <block id="b0c05f527708a61cd059fe6e97654d1e" category="paragraph">O NetApp Disaster Recovery oferece várias opções de licenciamento, incluindo uma avaliação gratuita, uma assinatura de pagamento conforme o uso e a opção de trazer sua própria licença (BYOL). Confirme seu modelo de licenciamento antes de configurar o Disaster Recovery para garantir que o serviço atenda às necessidades da sua organização, principalmente se você estiver usando o NetApp Console local, que requer uma licença BYOL.</block>
+  <block id="ef540dd11711f2a218d1a840ebf48959" category="paragraph">O Disaster Recovery oferece um <block ref="ba06a015326ce14d4153c9971bf23745" category="inline-xref-macro-rx"></block>período de avaliação. Após o término do período de avaliação, você deve adquirir uma licença para continuar usando o Disaster Recovery no NetApp Console ou no NetApp Console local. Você pode usar as seguintes opções de licenciamento:</block>
+  <block id="82060d81b7ce43c57280e879899f9a2c" category="cell">Tipo de licença</block>
+  <block id="4b7cdf097b91a67f73b507e6770c8406" category="cell">Aplicabilidade</block>
+  <block id="ed5b6a36bbbcba83deb3dfc122b04253" category="inline-link-macro">*Traga sua própria licença (BYOL)*</block>
+  <block id="6271855d90cbb7b259db8d1f93237323" category="cell"><block ref="6271855d90cbb7b259db8d1f93237323" category="inline-link-macro-rx"></block></block>
+  <block id="417e8a91698594f302065eac21bfd1f9" category="cell">Obtenha um arquivo de licença da NetApp (NLF) com seu representante de vendas da NetApp. Você pode usar o número de série da licença para ativar o BYOL no NetApp Console ou no NetApp Console local.</block>
+  <block id="20cdb41f1bb51c10d3ed003909d303da" category="inline-link-macro">*pagamento conforme o uso (PAYGO)*</block>
+  <block id="7eaeba913ac347ca089ed26c71acffc9" category="cell"><block ref="7eaeba913ac347ca089ed26c71acffc9" category="inline-link-macro-rx"></block></block>
+  <block id="35a5c0cb6ec5c6f60415635d2dec15a5" category="cell">Adquira uma licença em um marketplace de hiperescaladores (por exemplo, AWS Marketplace).</block>
+  <block id="b4e0cdbc7d41201bb3086ca3ba679083" category="list-text">Apenas o NetApp Console</block>
+  <block id="8b5c65bab842a91a05b217d954ed31d5" category="section-title">Como as cobranças são calculadas</block>
+  <block id="3c31c5ebf7b4127e7f163232b968f5c9" category="section-title">Disponibilidade do serviço após o vencimento da licença</block>
+  <block id="1c55481cd2b9d86b17915b83fd49e970" category="paragraph">Após o vencimento da sua licença ou do período de avaliação gratuita, você terá acesso limitado ao Disaster Recovery. Somente as seguintes operações são suportadas:</block>
+  <block id="8ebc94be462a653f3870a3588090745d" category="paragraph">Para continuar após o período de teste, você precisará adquirir uma licença BYOL ou uma assinatura PAYGO. Você pode obter uma licença a qualquer momento e não pagará até o término do período de teste.</block>
+  <block id="16ef4a87e21e8a235364a607f1df9536" category="list-title">Ative o período de teste gratuito</block>
+  <block id="f2f1f584b454558dcb955fbe0bee10dd" category="list-text">Para o NetApp Console, faça login no<block ref="d6205946f936217747639e85e1340e8f" category="inline-link-rx"></block>. Para o NetApp Console local, faça login na sua instância local do NetApp Console.</block>
+  <block id="03ceb02007c09936663d7a2b7cac305e" category="list-text">Na navegação à esquerda, selecione *Proteção* &gt; *Recuperação de desastres*.</block>
+  <block id="b1251cf8ae4d48629faad38d9360db4d" category="list-text">Para o NetApp Console local, nenhum agente do Console é necessário; pule para a próxima etapa. Para o NetApp Console, você deve adicionar um agente do Console. Para saber como, consulte <block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block>.</block>
+  <block id="923e7d6625e3195be71e6fd5a714799d" category="list-text">Selecione *Iniciar teste gratuito*.</block>
+  <block id="3e582774f9cd9bc5f1b45009cca9d93d" category="paragraph">O período de teste expira automaticamente após 30 dias, mas você pode optar por encerrá-lo antecipadamente. Expanda as instruções para saber como.</block>
+  <block id="b7c8def6f42594b7f78249a7f45fa58d" category="example-title">Encerrar um período de teste</block>
+  <block id="455059888906ddd6c1b960aa0a3ca425" category="admonition">Se você encerrar o período de avaliação gratuita sem adquirir uma licença ou assinatura e sem solicitar a exclusão de dados, o Disaster Recovery excluirá todos os seus dados 60 dias após o término da avaliação gratuita.</block>
+  <block id="3b32ccaa0766722aa2afed59d3051ca8" category="section-title">Adquirir uma licença</block>
+  <block id="22d5f044a9413aed0f8e3207e27ddf24" category="paragraph">Após o término do período de teste gratuito, você pode comprar uma licença da NetApp ou assinar por meio de um marketplace.</block>
+  <block id="d7e85e2b1d9e93f27a3a5e1f9ba5b785" category="paragraph">Para usar a recuperação de desastres com o NetApp Console local, você precisa de uma licença BYOL; para o NetApp Console, você pode usar uma licença PAYGO ou BYOL.</block>
+  <block id="de98ec0b0b396f2b7c6162c4e6caf3bf" category="section-title">Adquira uma licença BYOL por meio da NetApp</block>
+  <block id="15dbb503d369b2e9ff77cf027e8da021" category="paragraph">Com uma licença BYOL, você adquire a licença por meio do seu representante de vendas da NetApp. Você recebe um NetApp License File (NLF), que é adicionado ao NetApp Console. A</block>
+  <block id="81a633176c6e8ae0758ae4c7aeb3b923" category="paragraph">Você usa o NetApp Console ou a implantação local do NetApp Console para gerenciar licenças BYOL. Você pode adicionar novas licenças, atualizar licenças existentes e visualizar o status das licenças a partir do Console.</block>
+  <block id="053b4884f108724f51751445f3fa132f" category="inline-link">Saiba mais sobre como adicionar licenças</block>
+  <block id="ecc3952d3e2cfa4951474032864c7c9a" category="paragraph"><block ref="b3309669576eb9e10c25cb147fe4e7a8" category="inline-link-rx"></block>.</block>
+  <block id="dfc06e7b417dee20fb606347df256beb" category="section-title">Adquira uma licença do marketplace</block>
+  <block id="f72d1dfcc65c128e22c9723657cfdbae" category="paragraph">Você pode adquirir uma licença PAYGO por meio de um marketplace de hiperescalador, geralmente por um período anual.</block>
+  <block id="fc9b0f2612b82b58817b878a7ba282c6" category="section-title">Atualize sua licença</block>
+  <block id="c2d85c4c8db43a93576ea92acc2d6f3b" category="paragraph">Certifique-se de manter sua licença atualizada para continuar tendo acesso ao Disaster Recovery e manter seus planos de recuperação de desastres ativos. Se sua licença estiver perto da data de expiração ou se sua capacidade licenciada estiver atingindo o limite, você será notificado na UI do Disaster Recovery. Atualize sua licença do Disaster Recovery antes que ela expire para que não haja interrupção no seu serviço.</block>
+  <block id="aa64dc71c64e0be56e2d4abc8225c7da" category="inline-link-macro">Atualize as licenças no NetApp Console</block>
+  <block id="2f1949b43df2bb90b45f2f39c2357446" category="paragraph">Para obter mais informações, consulte <block ref="6717104b73d74adecd2c5efb9cfe3704" category="inline-link-macro-rx"></block>.</block>
+  <block id="1a64901c54ab09814efdf25e5f43e721" category="inline-link-macro">Saiba mais sobre Licenses and subscriptions</block>
+  <block id="09c95fc58e886ec55bd53679d13e53ae" category="list-text"><block ref="09c95fc58e886ec55bd53679d13e53ae" category="inline-link-macro-rx"></block></block>
+  <block id="73178f0d72f286f8510afcca8579d206" category="inline-link-macro">Os NetApp Intelligent Services no marketplace da AWS</block>
+  <block id="0f1c5ac24d1efc971a6a61384a106a64" category="list-text"><block ref="0f1c5ac24d1efc971a6a61384a106a64" category="inline-link-macro-rx"></block></block>
+  <block id="3e66ec1f5b33024ed80b171a0a7ee96c" category="inline-link-macro">NetApp Intelligent Services no marketplace do Azure</block>
+  <block id="5cef394d7d34ad42b1cf10054acf031e" category="list-text"><block ref="5cef394d7d34ad42b1cf10054acf031e" category="inline-link-macro-rx"></block></block>
+  <block id="6dd9227b7da29aa389779a0035081009" category="list-text">Para o NetApp Console, se você ainda não adicionou um agente do Console, adicione um. Para obter detalhes, consulte<block ref="552a7d66ccd9c93a9dbc55fd8ef74d52" category="inline-link-rx"></block>. Se você é um usuário do NetApp Console com um agente existente, ao selecionar *Disaster recovery*, uma mensagem sobre inscrição é exibida.</block>
+  <block id="0d5b5e1d05c802255412c8cb84345223" category="paragraph">Observe que, para o NetApp Console local, somente a recuperação de ambiente local para ambiente local é compatível.</block>
+  <block id="a02b3c99955506186f484045d87a01da" category="admonition">Para o NetApp Console local, nenhum agente do Console é necessário.</block>
+  <block id="35b2c01bb23ae1ad36d58866fe81649b" category="inline-link-macro">Para recuperação de desastres no NetApp Console, implante um agente do Console</block>
+  <block id="762889fd410498432eff50b906199019" category="list-text"><block ref="762889fd410498432eff50b906199019" category="inline-link-macro-rx"></block></block>
+  <block id="a326861cf2daf2a229a70baee290f7bd" category="paragraph">Você pode usar o Disaster Recovery para proteger VMs do VMware hospedadas em um ou mais clusters do vCenter, replicando os datastores das VMs para outro cluster do vCenter, seja no mesmo datacenter privado ou em um datacenter privado remoto ou colocalizado. Para situações on-premises para on-premises no NetApp Console, instale o agente do Console em um dos sites físicos.</block>
+  <block id="fb5b8fe22aa600b5a08ff7aede291552" category="paragraph">Certifique-se de que os seguintes requisitos sejam atendidos antes de configurar a recuperação de desastres para proteção entre ambientes locais no NetApp Console ou no NetApp Console local:</block>
+  <block id="74c7cb96f7791a12c61d034d209367f5" category="doc">Saiba mais sobre o desempenho de recuperação no NetApp Disaster Recovery para o NetApp Console local</block>
+  <block id="a3a67ae20d8a4fe77f1edc191eb9aed0" category="section-title">Desempenho do VMware</block>
+  <block id="5b977a6e79c3d527a2a69abad3573c76" category="paragraph">| Escala | Capacidade de execução de tarefas por locatário | VMs por plano | - | - | - | | Pequeno | 20 | 100 | Médio | 30 | 125 | Grande | 50 | 200</block>
+  <block id="57363f0cf10fa9b37669f212d13dfb94" category="paragraph">| Escala | Capacidade de execução de tarefas por locatário | Aplicativos por plano | - | - | - | | Pequeno | 20 | 6 | Médio | 30 | 6 | Grande | 50 | 6</block>
+  <block id="d8ac9aa3a6ff5f30c1ff5c326392453c" category="section-title">Outras notas</block>
+  <block id="a73c68929b931b5d0d18cf50d28e7b03" category="paragraph">Intervalo de backup: mínimo de 30 minutos. Intervalo de conformidade: mínimo de 30 minutos. Intervalo de descoberta: 30 minutos é aceitável. VMs por datastore: 20 a 30 Até 4 RGs no caso de VmWare, 6 RGs/aplicativos no caso de Kubernetes</block>
+  <block id="b4755c82db73f995e7a3eda48c8a7bdc" category="admonition">Para o NetApp Console local, não é necessário um agente do Console.</block>
+  <block id="7b365f7318eca89ab30730564abeefd8" category="list-text">Para implantações do NetApp Console, no agente do NetApp Console, use as opções de conectividade do seu provedor de nuvem, conecte-se à VM Linux na qual o agente do Console é executado e reinicie o serviço "occm" usando o comando<block ref="8a101e578f40cd60390b7bf862cd4130" prefix=" " category="inline-code"></block>.</block>
+  <block id="fae3c6252c61ece93e3614516d5df35c" category="section-title">Limitações com o NetApp Console local</block>
+  <block id="a3cf0a0eb3db8544cd7cba72c0419caa" category="list-text">As notificações por e-mail não têm suporte em implantações locais do NetApp Console.</block>
+  <block id="99378ea8ea9ff1335ada3b55941c6a1f" category="list-text">Apenas a recuperação de desastres de on-premises para on-premises é compatível.</block>
+  <block id="148403535d22b6215b9f3645cb88f579" category="list-text">Você deve usar uma licença BYOL (bring-your-own-license) para o NetApp Console local.</block>
+  <block id="eb1bf5842214c9e4b14cc380d00feebb" category="summary">O NetApp Disaster Recovery é um serviço de recuperação de desastres baseado em nuvem que automatiza os fluxos de trabalho de recuperação de desastres. Com o NetApp Disaster Recovery, você pode replicar seus aplicativos VMware e Kubernetes locais, executados no armazenamento ONTAP, para um site de recuperação de desastres.</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">01 de dezembro de 2026</block>
+  <block id="5a333e095a922b58c4ae93e0731a100b" category="admonition">Para cargas de trabalho do VMware, o endereço MAC (Media Access Control) da VM de origem persiste em caso de failover e failback.</block>
+  <block id="4751b0976567cb6da422686ed1082ab0" category="paragraph">Se você executar novamente uma tarefa de descoberta, ressincronização, conformidade, proteção, plano de replicação ou retenção de backup que falhou, foi cancelada ou expirou, o Disaster Recovery registrará a nova execução como uma nova tarefa. Para solicitações que não foram ocultadas, a tarefa identifica o usuário que iniciou a nova execução, para que você possa ver quem realizou a ação. As novas execuções de operações de failback, failover e migração são listadas na tarefa original, e o usuário que iniciou a nova execução não é listado.</block>
+  <block id="9564e2eb626a761efd252447d48361af" category="admonition">Para o NetApp Console, certifique-se de que tanto a origem quanto o destino usem o mesmo agente do NetApp Console.</block>
+  <block id="b5fa267b29c3469032bb95088d66d563" category="list-text">Verifique se o *Site* está correto. Para o NetApp Console escolha o *Console agent* no menu suspenso.</block>
+  <block id="3303dccb394959021ffcec8b49d1bf9a" category="list-text">Insira um *Nome* para o AppVault.</block>
+  <block id="94ec453f75ccc735a44d8738e14718e4" category="list-text">Para implantações do NetApp Console, selecione o *agente do Console* ao qual o AppVault deve se conectar. Para o NetApp Console local, nenhum agente do Console é necessário.</block>
+  <block id="f3d976799ce3c0991c9700c16f76085e" category="list-text">Para implantações do NetApp Console, selecione o *agente do Console* ao qual o AppVault deve se conectar.</block>
 </blocks>

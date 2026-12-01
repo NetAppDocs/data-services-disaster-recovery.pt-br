@@ -19,7 +19,7 @@ Aprenda como configurar o NetApp Disaster Recovery, garantindo que seu sistema a
 A função de _Super admin_ ou _Organization admin_ é necessária para implantar um agente do Console e atribuir permissões.
 
 [role="quick-margin-list"]
-* link:https://docs.netapp.com/us-en/console-setup-admin/concept-agent-install-options.html["Implantar um agente de Console"^]
+* link:https://docs.netapp.com/us-en/console-setup-admin/concept-agent-install-options.html["Para recuperação de desastres no NetApp Console, implante um agente do Console"^]
 * link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["Analise as funções de usuário do NetApp Disaster Recovery e atribua permissões aos usuários que precisam delas"^]
 * link:../get-started/dr-prerequisites.html["Certifique-se de que seu sistema atenda a esses requisitos"]
 * Certifique-se de atender aos requisitos adequados para o seu tipo de carga de trabalho:
